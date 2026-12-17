@@ -21,10 +21,10 @@ packages:
     dependency: "direct main"
     description:
       name: archive
-      sha256: de5ac590b8155e4e676088d714bd41ea620449a6adc0f7950c5073874b287ddb
+      sha256: "2fda90592c0afd219c5e285618a98da835cd10df38372666093d25dfe457a2d0"
       url: "https://pub.dev"
     source: hosted
-    version: "4.6.0"
+    version: "4.7.1"
   args:
     dependency: "direct dev"
     description:
@@ -237,10 +237,10 @@ packages:
     dependency: "direct main"
     description:
       name: fl_chart
-      sha256: "9f11b0b87a6b1843f5ca666ade4a62c08da1a6b7f9efeb91bb2c6f3fa6e31a9a"
+      sha256: "19e4b58179f77b0858ddb9f2db321394e466cba7b2b918b0af7abd79754a1de9"
       url: "https://pub.dev"
     source: hosted
-    version: "1.3.1"
+    version: "1.3.2"
   flutter:
     dependency: "direct main"
     description: flutter
@@ -316,10 +316,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_svg
-      sha256: "455a22036f8d1b7c74f53283c8644d6af2f6f7c9ec72c7b06a2ff70fb3954a54"
+      sha256: "3122d9b4bca546250b635096913d35a5e7ffd646a71fc31f83460a74d6132ac8"
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.0"
+    version: "2.6.0"
   flutter_test:
     dependency: "direct dev"
     description: flutter
@@ -355,26 +355,26 @@ packages:
     dependency: transitive
     description:
       name: google_mlkit_commons
-      sha256: "3e69fea4211727732cc385104e675ad1e40b29f12edd492ee52fa108423a6124"
+      sha256: "58b969da65027b6242afb38b944f5a0d3f6b90305b29d70b0cca3048a50b4263"
       url: "https://pub.dev"
     source: hosted
-    version: "0.11.1"
+    version: "1.0.3"
   google_mlkit_text_recognition:
     dependency: "direct main"
     description:
       name: google_mlkit_text_recognition
-      sha256: "10a8d1a64fa21efda89514f6df88bbb7885be3ae1bfb7a6d229132d802a20d22"
+      sha256: "546e3e40181af7166d539f44416ff592a88bd12de61625ad9f2ec7166624f12b"
       url: "https://pub.dev"
     source: hosted
-    version: "0.15.1"
+    version: "1.0.3"
   gpt_markdown:
     dependency: "direct main"
     description:
       name: gpt_markdown
-      sha256: "948469e671fb6bce1d7ecdfb5b01b4ca5686741514f1274bf53b72452fecf07b"
+      sha256: f74e25c0d3adb51a2f2c8c2ca4148abe3c5dd260d6b0a4b84641793e4a44ba89
       url: "https://pub.dev"
     source: hosted
-    version: "1.4.1"
+    version: "1.4.2"
   home_widget:
     dependency: "direct main"
     description:
@@ -663,10 +663,10 @@ packages:
     dependency: "direct main"
     description:
       name: month_picker_dialog
-      sha256: acb19b732b14ac3b757faa7f4091001819b672816bc5f89af5d932e8b60e7db1
+      sha256: fbfdfe19f2c2249c0ea428cc1d5630cbfee0bae9c98375f0786191db8cde6b2e
       url: "https://pub.dev"
     source: hosted
-    version: "6.7.3"
+    version: "7.0.0"
   native_toolchain_c:
     dependency: transitive
     description:
@@ -900,34 +900,34 @@ packages:
     dependency: "direct main"
     description:
       name: sqflite
-      sha256: ed2ff27268e051bde8f0848d6ab86e0f6c01566484d3d358a46ff5e842b36216
+      sha256: "311c7c29259ff1e8b7f56c5a4bce7095360d28b8a70e16a6c5bb2a3909ad51d7"
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.6"
+    version: "2.4.7"
   sqflite_android:
     dependency: transitive
     description:
       name: sqflite_android
-      sha256: e75917dbfe721e6938fc4ff18d3e61549f17cf88a4eba189e2b270290d0c9be3
+      sha256: d170983377e8fb34bb69c7c7390011a2925c9d830554cc65b359e9d1209a1b6f
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.6"
+    version: "2.4.7"
   sqflite_common:
     dependency: "direct main"
     description:
       name: sqflite_common
-      sha256: "35a65713b6695fbc5f3596921c8af1dfe767942c96b6c5c80a739b16a10d47eb"
+      sha256: e0911e08f2acf12e55bbb411f8a79c2592fa8d27bbb5cd55163ecd80f7644162
       url: "https://pub.dev"
     source: hosted
-    version: "2.5.17"
+    version: "2.5.18+1"
   sqflite_common_ffi:
     dependency: "direct dev"
     description:
       name: sqflite_common_ffi
-      sha256: "9aad7a63bb8de6fe4c1e5367e8dcd8dfc89d491f44a526edf8e58a5a1fb1feed"
+      sha256: "6cab7807a0fc5b254ed294477bed122c726cb006ad80a5f726bc9dda6e4f7d9d"
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.7"
+    version: "2.4.8"
   sqflite_darwin:
     dependency: transitive
     description:
@@ -1092,34 +1092,34 @@ packages:
     dependency: transitive
     description:
       name: val_highlight
-      sha256: dbb36108dfc96aa09f544dc25dc769be0a60fa1c420a53bf23fadfafd7707049
+      sha256: "0614d9a7b816bb61ad8b07205336a3dafb12a1f6e7297a4e01f7b2695d06819e"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.1"
+    version: "1.0.0"
   val_highlight_flutter:
     dependency: transitive
     description:
       name: val_highlight_flutter
-      sha256: "68269b7050fce3f26e20d8884394fed1647153bc0b838bbd519ac8cc73612bb8"
+      sha256: "8890e92030937f4fdfe757b228bc816aad259911c0bc9ee4e6469b1f7acf3240"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.2"
+    version: "1.0.0"
   val_latex:
     dependency: transitive
     description:
       name: val_latex
-      sha256: ff7f4d937d4b84df4d79c3046aaeba85e1c198cc9f9ed2495567213865a5234c
+      sha256: "95c5b433a483f941d2722fd5c3e88b2acf43c9e5ae0ad75831c9ff3eabf8297d"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.4"
+    version: "1.0.0"
   val_latex_flutter:
     dependency: transitive
     description:
       name: val_latex_flutter
-      sha256: "7e80cd9c113e257c3f4ad779adb8a386e33e05ee2946960e3b96317ea6f47089"
+      sha256: "7b796a24689b7dac2fc551a8cb2ae0eca42cf8900f0370d24641c1725fdf82cd"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.4"
+    version: "1.0.0"
   vector_graphics:
     dependency: transitive
     description:
